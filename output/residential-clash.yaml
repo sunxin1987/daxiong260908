@@ -14,20 +14,18 @@ proxies:
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  type: vmess
-  server: 103.225.22.54
-  port: 56780
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    path: /?ed
     headers:
-      Host: www.bing.com
+      Host: 202.85.53.7
 - name: 🇯🇵 日本 (Japan) 03 (家宽) - xiaohe
   type: vmess
   server: 126.25.69.241
@@ -42,20 +40,22 @@ proxies:
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
-      Host: ''
+      Host: None
 - name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /?ed
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
-      Host: 202.85.53.7
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
